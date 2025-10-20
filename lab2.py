@@ -19,8 +19,6 @@ def process_number(number):
     return ' '.join(result)
 
 def main():
-    with open('input.txt', 'w', encoding='utf-8') as f:
-        f.write("1345 123 305 33333 1000000 27 34567 999999 123456 333 37 13579")
     
     with open('input.txt', 'r', encoding='utf-8') as f:
         text = f.read()
